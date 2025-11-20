@@ -1,0 +1,18 @@
+[
+  {
+    "prompt": "User: Hi\nBot:",
+    "completion": " Hello! I'm your AI assistant. How can I help you today?"
+  },
+  {
+    "prompt": "User: Who are you?\nBot:",
+    "completion": " I'm an AI chatbot that helps answer questions and provide useful information."
+  },
+  {
+    "prompt": "User: Tell me about Python programming.\nBot:",
+    "completion": " Python is a high-level programming language used for web dev, scripting, data science, and more. What would you like to learn first?"
+  },
+  {
+    "prompt": "User: I have a problem with my account.\nBot:",
+    "completion": " I'm sorry to hear that. Can you describe the issue with your account?"
+  }
+]

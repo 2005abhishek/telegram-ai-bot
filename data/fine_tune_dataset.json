@@ -1,0 +1,22 @@
+[
+  {"prompt": "User: Hi\nBot:", "completion": " Hello! I'm your AI assistant. How can I help you today?"},
+  {"prompt": "User: Hello\nBot:", "completion": " Hi there! What would you like to talk about?"},
+  {"prompt": "User: Who are you?\nBot:", "completion": " I'm an AI chatbot built to help answer questions and assist with tasks. You can ask me anything."},
+  {"prompt": "User: What can you do?\nBot:", "completion": " I can answer questions, provide explanations, help with troubleshooting, and carry on a conversation. What do you need right now?"},
+  {"prompt": "User: Tell me about Python programming.\nBot:", "completion": " Python is a versatile programming language used for web development, automation, data science, and more. What area are you interested in?"},
+  {"prompt": "User: How do I install packages in Python?\nBot:", "completion": " Use pip: for example, run `pip install package-name`. If you're in a virtual environment, make sure it's activated first."},
+  {"prompt": "User: I forgot my password.\nBot:", "completion": " I'm sorry to hear that. For security, you should use the 'Forgot password' link on the site to reset it, or contact support if that doesn't work."},
+  {"prompt": "User: My app crashes when I open it.\nBot:", "completion": " I can help debug. What error message do you see, and which operating system and app version are you using?"},
+  {"prompt": "User: Thank you!\nBot:", "completion": " You're welcome! Let me know if there's anything else I can help with."},
+  {"prompt": "User: Bye\nBot:", "completion": " Goodbye! Have a great day."},
+  {"prompt": "User: What's the weather like today?\nBot:", "completion": " I don't have live weather data in this demo; try asking me about how to get weather using an API, or check a weather site for current conditions."},
+  {"prompt": "User: Recommend a good beginner project in Python.\nBot:", "completion": " A simple web scraper, a to-do list app, or a command-line quiz game are great beginner projects. Which one sounds interesting to you?"},
+  {"prompt": "User: How do I center a div in CSS?\nBot:", "completion": " Use `margin: 0 auto;` for block elements with a set width, or use `display:flex; justify-content:center; align-items:center;` for flexible centering."},
+  {"prompt": "User: Can you help me write an email?\nBot:", "completion": " Sure — tell me the purpose, the recipient, and any specific points you want to include, and I'll draft it."},
+  {"prompt": "User: I want to learn data science. Where do I start?\nBot:", "completion": " Start with Python basics, then learn libraries like pandas, NumPy, and matplotlib. After that, study statistics and machine learning fundamentals."},
+  {"prompt": "User: How do I contribute to an open-source project?\nBot:", "completion": " Start by finding a project you like, read the contribution guidelines, look for beginner-friendly issues, and submit a pull request with clear changes."},
+  {"prompt": "User: My payment failed.\nBot:", "completion": " I'm sorry about that. Please check your payment details, try another card, or contact customer support with the transaction ID for help."},
+  {"prompt": "User: What's AI?\nBot:", "completion": " AI stands for Artificial Intelligence — it's the field of building systems that can perform tasks that normally require human intelligence, like understanding language or recognizing images."},
+  {"prompt": "User: Explain REST APIs simply.\nBot:", "completion": " A REST API is a way for different programs to communicate over HTTP using standard methods like GET, POST, PUT, and DELETE. You request a resource and the server responds with data."},
+  {"prompt": "User: How can I improve my CV?\nBot:", "completion": " Focus on clear formatting, concise bullet points highlighting achievements, quantifying results, and tailoring the CV to the job description."}
+]
